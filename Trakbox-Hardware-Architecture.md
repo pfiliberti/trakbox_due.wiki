@@ -37,7 +37,7 @@ The Display utilized in the original Trakbox is an Hitachi 44780 compatible disp
 The 8255 PIO allows expansion to 3 parallel i/o ports each with a programmable direction as inputs or outputs. The 8255 in the original trakbox design was wired as follows:
 
 * Port A - 8 Bit output bus to LCD Display.
-* Port B - 8 Bit input bus to BCD Switch (Port Bits 0-3) used as mode selector. Bits 4-7 are available for future use.
+* Port B - 8 Bit input bus to BCD Switch (Port Bits 0-3) used as mode selector. Bit 4 is tied to operate switch. Bit 5 is ADC Selector bit. Bit 7 pulled to ground to force 1200 baud.
 * Port C - 8 Bit output bus to external devices.
 ### Port C Output Breakdown
 1. Bit 0 - Azimuth Rotor Control CCW
@@ -49,6 +49,11 @@ The 8255 PIO allows expansion to 3 parallel i/o ports each with a programmable d
 7. Bit 6 - Mic Click Up
 8. Bit 8 - Rotor Brake
 
+## UPD7004C ADC Input Breakdown
+* ADC0 - Azmimuth Rotor Position 
+* ADC1 - Elevation Rotor Position
+* ADC2 - ADC2 can be tied to desciminator see Opreration Manual.
+* ADC3 - Unused
 
 
 
