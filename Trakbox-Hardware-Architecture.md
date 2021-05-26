@@ -52,8 +52,8 @@ The 8255 PIO allows expansion to 3 parallel i/o ports each with a programmable d
 ## UPD7004C ADC Input Breakdown
 * ADC0 - Azmimuth Rotor Position 
 * ADC1 - Elevation Rotor Position
-* ADC2 - ADC2 can be tied to desciminator see Opreration Manual.
-* ADC3 - Unused
+* ADC2 - 
+* ADC3 - ADC3 can be tied to desciminator see Operation Manual.
 
 
 
