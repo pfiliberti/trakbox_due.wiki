@@ -37,6 +37,8 @@ That's when I had an idea. Since the firmware image for the trakbox was released
 available on many different inernet sites as an eprom image, why not write some software for a faster, more modern
 embedded microcontroller that could emulate the trakbox cpu (805x) and also emulate the hardware of the
 original trakbox. In this way the firmware could be utilized as distributed on newer hardware and therefore
-a new trakbox could be made available for hams to build.
-This is how this project began. 73
+a new trakbox could be made available for hams to build. Before I could begin the project I received several
+emails from Japan eventually leading to the Authors allowing release under MIT License. So this repository
+is twofold now, one to keep the older code possibly up to date and useful, but more toward porting the code
+to newer more powerful hardware so that a new trakboxDue can be realized with more modern features and options.
 
